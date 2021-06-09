@@ -1,1 +1,2 @@
-Welcome to the jest wiki!
+### 🍏기술
+- [jest test환경]()
