@@ -56,3 +56,7 @@ if(process.env.NODE_ENV !== 'test') {
     await mongoose.disconnect()
   })
 ```
+
+
+
+[jest cli docs](https://jestjs.io/docs/cli#detectopenhandles)
